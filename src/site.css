@@ -50,7 +50,10 @@ h1{font-size:clamp(44px,6.3vw,82px);line-height:1.18;letter-spacing:-.075em;font
 .logo-detail p{margin:0;color:var(--muted);font-size:15px;line-height:1.9;max-width:720px;word-break:keep-all}
 .values{padding-top:90px;padding-bottom:90px}
 .value-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}
-.value-item{border-top:1px solid var(--line);padding-top:22px;position:relative}\n.value-dot{display:block;width:16px;height:16px;border-radius:50%;background:var(--dot);margin:0 0 22px;animation:value-dot-pulse 11.2s linear infinite}\n.value-dot-1{animation-delay:0s}.value-dot-2{animation-delay:2.8s}.value-dot-4{animation-delay:5.6s}.value-dot-3{animation-delay:8.4s}\n@keyframes value-dot-pulse{0%{transform:scale(1);background:#7F7F7F}6.25%{transform:scale(1.12);background:#6597C0}12.5%{transform:scale(1.2);background:#4F9FC4}18.75%{transform:scale(1.12);background:#6597C0}25%,100%{transform:scale(1);background:#7F7F7F}}
+.value-item{border-top:1px solid var(--line);padding-top:22px;position:relative}
+.value-dot{display:block;width:16px;height:16px;border-radius:50%;background:var(--dot);margin:0 0 22px;animation:value-dot-pulse 11.2s linear infinite}
+.value-dot-1{animation-delay:0s}.value-dot-2{animation-delay:2.8s}.value-dot-4{animation-delay:5.6s}.value-dot-3{animation-delay:8.4s}
+@keyframes value-dot-pulse{0%{transform:scale(1);background:#7F7F7F}6.25%{transform:scale(1.12);background:#6597C0}12.5%{transform:scale(1.2);background:#4F9FC4}18.75%{transform:scale(1.12);background:#6597C0}25%,100%{transform:scale(1);background:#7F7F7F}}
 .value-index{font-family:"Montserrat",sans-serif;color:#999;font-size:11px;letter-spacing:.16em}
 .value-item h3{font-size:22px;letter-spacing:-.045em;margin:17px 0 12px}
 .value-item p{font-size:14px;line-height:1.9;color:var(--muted);margin:0;word-break:keep-all}
