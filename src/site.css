@@ -97,7 +97,7 @@ footer{border-top:1px solid var(--line)}
  .hero-inner{padding-top:10px}
  h1{font-size:clamp(38px,10vw,50px)}
  .hero-copy{max-width:94%;font-size:15px;margin-top:23px}
- .hero-symbol{width:42vw;max-width:170px;right:22px;top:29%;transform:translateY(0);opacity:.11}
+ .hero-symbol{width:42vw;max-width:170px;right:12px;top:56%;transform:translateY(0);opacity:.11}
  .hero-actions{margin-top:32px;gap:18px}
  .scroll-hint{left:22px;bottom:25px}
  .page-hero{padding-top:75px;padding-bottom:48px}
