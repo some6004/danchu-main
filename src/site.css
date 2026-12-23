@@ -65,9 +65,10 @@ h1{font-size:clamp(44px,6.3vw,82px);line-height:1.18;letter-spacing:-.075em;font
 .service-feature{padding-top:55px;padding-bottom:90px}
 .service-image-frame{width:100%;padding:12px;background:#f4f5f7;border:1px solid #e6e8eb;border-radius:18px;overflow:hidden}
 .service-image-frame img{display:block;width:100%;height:auto;aspect-ratio:1382/736;object-fit:contain;border-radius:10px;background:#fff}
-.service-caption{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;padding:36px 0 0}
+.service-caption{display:grid;grid-template-columns:1fr;gap:30px;align-items:start;padding:36px 0 0}
 .service-caption h2{font-size:clamp(28px,3.6vw,42px);letter-spacing:-.06em;margin:0}
 .service-caption p{font-size:15px;line-height:1.9;color:var(--muted);margin:15px 0 0;max-width:620px;word-break:keep-all}
+.service-caption .service-image-frame{margin-top:2px}
 .button-link{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 21px;border:1px solid #333;background:#222;color:#fff;font-size:13px;font-weight:650;white-space:nowrap}
 .projects{border-top:1px solid var(--line);padding-top:74px;padding-bottom:86px}
 .project-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
