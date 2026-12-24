@@ -152,7 +152,7 @@ footer{border-top:1px solid var(--line)}
 .home-process article{border-top:1px solid var(--line);padding-top:20px}
 .home-process h3{font-size:22px;margin:18px 0 10px}
 .home-service-cta{background:#f7f7f6}
-.home-service-inner{padding-top:78px;padding-bottom:78px;display:flex;align-items:center;justify-content:space-between;gap:50px}
+.home-service-inner{padding-top:112px;padding-bottom:112px;display:flex;align-items:flex-start;justify-content:flex-start;flex-direction:column;gap:28px}
 .home-service-inner>div{max-width:700px}
 .home-service-inner h2{font-size:clamp(32px,4vw,46px)}
 .home-service-inner>div>p:last-child{font-size:15px;line-height:1.9;color:var(--muted);margin:18px 0 0;max-width:630px;word-break:keep-all}
