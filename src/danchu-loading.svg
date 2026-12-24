@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="370" height="320" viewBox="0 0 185 160" role="img" aria-labelledby="title desc">
 <title id="title">DANCHU LAB</title><desc id="desc">Four-dot Danchu Lab mark with animated dots and wordmark.</desc>
-<defs><style>
+<defs><style>@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap');
+
 .dot{fill:#7F7F7F;transform-box:fill-box;transform-origin:center;animation:clockwise-pulse 11.2s linear infinite}
 .d1{animation-delay:0s}.d2{animation-delay:2.8s}.d4{animation-delay:5.6s}.d3{animation-delay:8.4s}
 @keyframes clockwise-pulse{0%{transform:scale(1);fill:#7F7F7F}6.25%{transform:scale(1.2);fill:#6597C0}12.5%{transform:scale(1.3);fill:#4F9FC4}18.75%{transform:scale(1.2);fill:#6597C0}25%,100%{transform:scale(1);fill:#7F7F7F}}
