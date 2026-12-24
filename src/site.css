@@ -197,3 +197,28 @@ footer{border-top:1px solid var(--line)}
  .logo-detail-mark .brand-mark{width:90px;height:90px}
  .brand-wordmark-large{margin:30px 0 0;font-size:27px;letter-spacing:3.915px}
 }
+
+
+/* Brand identity specifications */
+.symbol-spec{display:grid;grid-template-columns:minmax(260px,.8fr) 1.2fr;gap:64px;align-items:center;margin:34px 0 0;padding:30px 0;border-top:1px solid var(--line)}
+.symbol-spec-visual{display:flex;align-items:center;justify-content:center;min-height:210px}
+.symbol-spec-visual svg{display:block;width:100%;max-width:330px;height:auto;overflow:visible}
+.symbol-spec-copy h3,.wordmark-spec h3{font-size:19px;letter-spacing:-.04em;margin:0 0 12px}
+.symbol-spec-copy>p,.wordmark-spec>p{font-size:14px;line-height:1.9;color:var(--muted);margin:0 0 20px;max-width:650px;word-break:keep-all}
+.brand-spec-list{display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;margin:0}
+.brand-spec-list>div{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:0 0 9px}
+.brand-spec-list dt{font-size:12px;color:var(--muted);white-space:nowrap}
+.brand-spec-list dd{font-size:12px;font-weight:600;color:#555;margin:0;text-align:right}
+.spec-swatch{display:inline-block;width:11px;height:11px;border-radius:50%;background:#858585;vertical-align:-1px;margin-right:6px}
+.wordmark-swatch{background:#666}
+.wordmark-section{margin-top:52px;padding-top:34px;border-top:1px solid var(--line)}
+.wordmark-section .brand-wordmark-large{margin:0 0 28px 0}
+.wordmark-spec{max-width:900px}
+@media(max-width:760px){
+ .symbol-spec{grid-template-columns:1fr;gap:18px;margin-top:22px;padding-top:24px}
+ .symbol-spec-visual{min-height:175px}
+ .symbol-spec-visual svg{max-width:300px}
+ .brand-spec-list{grid-template-columns:1fr;gap:10px}
+ .wordmark-section{margin-top:36px;padding-top:26px}
+ .wordmark-section .brand-wordmark-large{margin:0 0 24px}
+}
