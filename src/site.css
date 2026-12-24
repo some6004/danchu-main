@@ -190,10 +190,10 @@ footer{border-top:1px solid var(--line)}
 .logo-detail{grid-template-columns:170px 1fr;align-items:center;gap:54px}
 .logo-detail-mark{min-height:170px}
 .logo-detail-mark .brand-mark{width:130px;height:130px}
-.brand-wordmark-large{margin:42px 0 0 224px;font-family:"Montserrat",sans-serif;font-size:36px;font-weight:600;letter-spacing:2.1px;line-height:1.15;color:#666}
+.brand-wordmark-large{margin:42px 0 0 224px;font-family:"Montserrat",sans-serif;font-size:36px;font-weight:600;letter-spacing:5.4px;line-height:1.15;color:#666}
 @media(max-width:760px){
  .logo-detail{grid-template-columns:1fr;gap:18px}
  .logo-detail-mark{min-height:100px;justify-content:flex-start}
  .logo-detail-mark .brand-mark{width:90px;height:90px}
- .brand-wordmark-large{margin:30px 0 0;font-size:27px;letter-spacing:2.1px}
+ .brand-wordmark-large{margin:30px 0 0;font-size:27px;letter-spacing:3.915px}
 }
